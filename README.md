@@ -1,16 +1,23 @@
-# tweeter
+# InstaF1 - Frontend (Flutter)
 
-A new Flutter project.
+Cliente en Flutter para **InstaF1**, la red social de Fórmula 1. Se comunica con la API de Spring Boot para mostrar el feed en tiempo real, permitir subir publicaciones, dar likes y comentar.
 
-## Getting Started
+### APK de la App
+Puedes encontrar la última versión compilada lista para instalar en:
+`build/app/outputs/flutter-apk/app-release.apk`
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+### Detalles del diseño y funcionalidades
+* **Estilo F1:** Tarjetas de publicaciones con colores dinámicos según la escudería elegida.
+* **Feed dinámico:** El post más reciente aparece arriba del todo en tamaño grande (16:9) con un indicador de "Novedad".
+* **Rango de usuarios:** En las publicaciones y comentarios se muestran etiquetas junto al nombre si eres administrador (`ADM` en rojo) o moderador (`MOD` en naranja).
+* **Alertas del paddock:** Barra de entrada de texto rápida para redactar avisos del paddock (sanciones, abandonos, etc.) con iconos dinámicos (`⚠️` o `🏁`).
+* **Snackbars personalizados:** Avisos de sistema con estilo retro de F1 (fuente monoespaciada y colores de carrera).
+* **Validación de datos:** Control en el registro de usuarios (contraseñas seguras y correo con formato válido).
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Tecnologías utilizadas
+* **Flutter & Dart**
+* **HTTP** para la comunicación con la API.
+* **Shared Preferences** para mantener abierta la sesión del usuario.
+* **File Picker** para seleccionar fotos del dispositivo al publicar.
